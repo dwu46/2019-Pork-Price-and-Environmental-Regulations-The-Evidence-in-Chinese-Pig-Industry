@@ -29,5 +29,3 @@ Here is an English summary of the report ***Pork Price and Environmental Regulat
       * **Regional Scalability**: When split by region, the negative impact of environmental regulation remains statistically significant in Eastern China (at the 10% level) but is statistically insignificant in the Mid-West region.
       * **Time-Lagged Model**: Introducing a 2-year lag for environmental regulations (`Lnenvir (t-2)`) results in a more substantial negative coefficient (-0.643), demonstrating that environmental policy implementations require time to take full effect.
 
-Would you like any further details on specific regression models, regional differences, or variable definitions?
-
